@@ -9,6 +9,8 @@ tags: [jfr, jfr-mcp, mcp, claude, ai, profiling, jafar]
 1. TOC
 {:toc}
 
+> **Update, December 2026:** the server has been renamed **jafar-mcp**. New setups should use `jafar-mcp@btraceio` (releases) and `jafar-mcp-latest@btraceio` (development snapshots). The `jfr-mcp@btraceio` and `jfr-mcp-latest@btraceio` aliases used below still work and run the same server.
+
 ## The Pitch You Didn't Ask For
 
 A JFR recording is one of the richest artifacts a JVM can produce. CPU samples, GC pauses, memory allocations, thread states, lock contention, I/O latency, class loading, JIT compilations, exceptions — all timestamped, all in one file. The problem was never the data. The problem is that a 200MB recording from a production JVM that melted down at 3am contains *all of it at once*, and the human staring at it has to know which questions to ask, in what order, and how to connect the answers.
@@ -17,7 +19,7 @@ Or you could let an AI do that part.
 
 Not "let an AI hallucinate a diagnosis from the filename." Actually let it open the recording, query events, correlate thread states with lock contention, extract resource utilization metrics, run systematic performance methodologies, and explain what it found — with evidence.
 
-That's what [jfr-mcp](https://github.com/jbachorik/jafar/tree/master/jfr-mcp) does. It's a [Model Context Protocol](https://modelcontextprotocol.io/) server that exposes the full depth of JFR analysis as a set of tools that any MCP-capable AI agent (Claude, for instance) can call directly. No copy-pasting terminal output. No narrowing down to a single event type and hoping it's the right one. The AI gets the whole recording, the whole query language, and established performance analysis frameworks to work with.
+That's what [jfr-mcp](https://github.com/btraceio/jafar/tree/main/jfr-mcp) does. It's a [Model Context Protocol](https://modelcontextprotocol.io/) server that exposes the full depth of JFR analysis as a set of tools that any MCP-capable AI agent (Claude, for instance) can call directly. No copy-pasting terminal output. No narrowing down to a single event type and hoping it's the right one. The AI gets the whole recording, the whole query language, and established performance analysis frameworks to work with.
 
 ## What MCP Actually Is (30-Second Version)
 
@@ -59,7 +61,7 @@ curl -Ls https://raw.githubusercontent.com/btraceio/jafar/main/jfr-mcp/install.s
 
 This installs JBang if needed, then installs the `jfr-mcp` command. One script, no prerequisites.
 
-The catalog alias is `jfr-mcp@btraceio` for stable releases and `jfr-mcp-dev@btraceio` for development snapshots. You can run directly without installing:
+The catalog alias is `jfr-mcp@btraceio` for stable releases and `jfr-mcp-latest@btraceio` for development snapshots. You can run directly without installing:
 
 ```bash
 jbang jfr-mcp@btraceio          # run without installing
@@ -76,7 +78,7 @@ jbang app install --force jfr-mcp@btraceio
 For dev snapshots where Maven Central caching may serve stale versions:
 
 ```bash
-jbang --fresh jfr-mcp-dev@btraceio
+jbang --fresh jfr-mcp-latest@btraceio
 ```
 
 ## Two Transports: STDIO and HTTP
@@ -145,7 +147,7 @@ For development snapshots, swap the alias:
   "mcpServers": {
     "jafar": {
       "command": "jbang",
-      "args": ["--fresh", "jfr-mcp-dev@btraceio", "--stdio"]
+      "args": ["--fresh", "jfr-mcp-latest@btraceio", "--stdio"]
     }
   }
 }
@@ -327,4 +329,4 @@ claude mcp add jafar -- jbang jfr-mcp@btraceio --stdio
 
 ---
 
-*jfr-mcp is part of [JAFAR](https://github.com/jbachorik/jafar) and available via [JBang](https://jbang.dev) and [Maven Central](https://central.sonatype.com/). Source on [GitHub](https://github.com/jbachorik/jafar/tree/master/jfr-mcp).*
+*jfr-mcp is part of [JAFAR](https://github.com/btraceio/jafar) and available via [JBang](https://jbang.dev) and [Maven Central](https://central.sonatype.com/). Source on [GitHub](https://github.com/btraceio/jafar/tree/main/jfr-mcp).*
