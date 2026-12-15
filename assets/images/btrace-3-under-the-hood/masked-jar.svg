@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 318" width="740" height="318" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#191919">
+<title id="t">Contents of the BTrace 3.0 jar by visibility</title>
+<desc id="d">A bar split into three parts: 257 regular class files visible to the bootstrap class loader; 1,970 masked classdata entries under META-INF/btrace loaded on demand by MaskedClassLoader; 275 masked classdata entries belonging to eight bundled extensions, each with its own class loader.</desc>
+<rect width="740" height="318" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
+<text x="16" y="22" fill="#191919" font-size="15" font-weight="600">One jar, and what each class loader can see of it</text>
+<text x="16" y="40" fill="#666666" font-size="13">The 2,502 class entries of the io.btrace:btrace jar that is published to Maven Central</text>
+<rect x="16.0" y="58" width="72.3" height="28" rx="4" fill="#257de0"/>
+<text x="24" y="77" fill="#ffffff" font-size="13" font-weight="600">257</text>
+<rect x="90.3" y="58" width="554.3" height="28" rx="4" fill="#f47230"/>
+<text x="98.31334932054357" y="77" fill="#ffffff" font-size="13" font-weight="600">1,970</text>
+<rect x="646.6" y="58" width="77.4" height="28" rx="4" fill="#00b894"/>
+<text x="654.6219024780175" y="77" fill="#ffffff" font-size="13" font-weight="600">275</text>
+<path d="M52.2 88 V100 H52.2 V112" fill="none" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="16" y="112" width="216" height="190" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="30" y="128" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="46" y="138" fill="#191919" font-size="13" font-weight="600">Visible: regular .class files</text>
+<text x="30" y="162" fill="#666666" font-size="13">The probe API, the extension</text>
+<text x="30" y="179" fill="#666666" font-size="13">APIs and the Loader. This is all</text>
+<text x="30" y="196" fill="#666666" font-size="13">the bootstrap class loader, and</text>
+<text x="30" y="213" fill="#666666" font-size="13">therefore your application,</text>
+<text x="30" y="230" fill="#666666" font-size="13">can ever see.</text>
+<line x1="30" x2="218" y1="256" y2="256" stroke="#e7e7e7"/>
+<text x="30" y="274" fill="#666666" font-size="12">loaded by</text>
+<text x="30" y="290" fill="#191919" font-size="13" font-weight="600">bootstrap class loader</text>
+<path d="M367.5 88 V100 H367.5 V112" fill="none" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="262" y="112" width="216" height="190" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="276" y="128" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="292" y="138" fill="#191919" font-size="13" font-weight="600">Masked: META-INF/btrace/</text>
+<text x="276" y="162" fill="#666666" font-size="13">Agent, compiler, client and ASM,</text>
+<text x="276" y="179" fill="#666666" font-size="13">stored as .classdata. To the JVM</text>
+<text x="276" y="196" fill="#666666" font-size="13">these are not classes. BTrace</text>
+<text x="276" y="213" fill="#666666" font-size="13">defines them itself, on demand,</text>
+<text x="276" y="230" fill="#666666" font-size="13">when it needs them.</text>
+<line x1="276" x2="464" y1="256" y2="256" stroke="#e7e7e7"/>
+<text x="276" y="274" fill="#666666" font-size="12">loaded by</text>
+<text x="276" y="290" fill="#191919" font-size="13" font-weight="600">MaskedClassLoader</text>
+<path d="M685.3 88 V100 H685.3 V112" fill="none" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="508" y="112" width="216" height="190" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="522" y="128" width="10" height="10" rx="2" fill="#00b894"/>
+<text x="538" y="138" fill="#191919" font-size="13" font-weight="600">Masked, per extension</text>
+<text x="522" y="162" fill="#666666" font-size="13">Eight bundled extensions, each</text>
+<text x="522" y="179" fill="#666666" font-size="13">under its own directory in</text>
+<text x="522" y="196" fill="#666666" font-size="13">META-INF/btrace-extensions/.</text>
+<text x="522" y="213" fill="#666666" font-size="13">A loader resolves names only</text>
+<text x="522" y="230" fill="#666666" font-size="13">below its own prefix.</text>
+<line x1="522" x2="710" y1="256" y2="256" stroke="#e7e7e7"/>
+<text x="522" y="274" fill="#666666" font-size="12">loaded by</text>
+<text x="522" y="290" fill="#191919" font-size="13" font-weight="600">one class loader per extension</text>
+</svg>

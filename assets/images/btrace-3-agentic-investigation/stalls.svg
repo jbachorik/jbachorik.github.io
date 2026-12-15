@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" width="740" height="300" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#191919">
+<title id="t">Slow authorize calls by worker thread</title>
+<desc id="d">Timeline with one lane per checkout worker. 6 refreshSession calls start about 0.6 to 0.8 seconds apart, each on one worker; after each one, the authorize calls of all four workers take 190 to 460 ms and return within about 25 ms of each other.</desc>
+<rect width="740" height="300" fill="#ffffff"/>
+<text x="16" y="22" fill="#191919" font-size="15" font-weight="600">Slow authorize calls land on all four workers at once</text>
+<text x="16" y="40" fill="#666666" font-size="13">PaymentClient.authorize calls over 100 ms, by worker thread, with the start of each refreshSession</text>
+<rect x="16" y="51" width="22" height="10" rx="2" fill="#257de0"/>
+<text x="44" y="60" fill="#666666" font-size="13">authorize call, start to return</text>
+<path d="M262 49 v14" stroke="#f47230" stroke-width="3" stroke-linecap="round"/>
+<circle cx="262" cy="49" r="4" fill="#f47230"/>
+<text x="272" y="60" fill="#666666" font-size="13">refreshSession starts on this thread</text>
+<line x1="92" x2="720" y1="118" y2="118" stroke="#e7e7e7"/>
+<text x="82" y="102.0" text-anchor="end" fill="#666666" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">checkout-0</text>
+<line x1="92" x2="720" y1="158" y2="158" stroke="#e7e7e7"/>
+<text x="82" y="142.0" text-anchor="end" fill="#666666" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">checkout-1</text>
+<line x1="92" x2="720" y1="198" y2="198" stroke="#e7e7e7"/>
+<text x="82" y="182.0" text-anchor="end" fill="#666666" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">checkout-2</text>
+<line x1="92" x2="720" y1="238" y2="238" stroke="#e7e7e7"/>
+<text x="82" y="222.0" text-anchor="end" fill="#666666" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">checkout-3</text>
+<line x1="92" x2="720" y1="78" y2="78" stroke="#e7e7e7"/>
+<line x1="107.4" x2="107.4" y1="238" y2="243" stroke="#c2c2c2"/>
+<text x="107.41861036091333" y="258" text-anchor="middle" fill="#666666" font-size="12">0 s</text>
+<line x1="184.5" x2="184.5" y1="238" y2="243" stroke="#c2c2c2"/>
+<text x="184.51166216548" y="258" text-anchor="middle" fill="#666666" font-size="12">0.5 s</text>
+<line x1="261.6" x2="261.6" y1="238" y2="243" stroke="#c2c2c2"/>
+<text x="261.60471397004665" y="258" text-anchor="middle" fill="#666666" font-size="12">1 s</text>
+<line x1="338.7" x2="338.7" y1="238" y2="243" stroke="#c2c2c2"/>
+<text x="338.69776577461334" y="258" text-anchor="middle" fill="#666666" font-size="12">1.5 s</text>
+<line x1="415.8" x2="415.8" y1="238" y2="243" stroke="#c2c2c2"/>
+<text x="415.79081757918" y="258" text-anchor="middle" fill="#666666" font-size="12">2 s</text>
+<line x1="492.9" x2="492.9" y1="238" y2="243" stroke="#c2c2c2"/>
+<text x="492.8838693837466" y="258" text-anchor="middle" fill="#666666" font-size="12">2.5 s</text>
+<line x1="570.0" x2="570.0" y1="238" y2="243" stroke="#c2c2c2"/>
+<text x="569.9769211883133" y="258" text-anchor="middle" fill="#666666" font-size="12">3 s</text>
+<line x1="647.1" x2="647.1" y1="238" y2="243" stroke="#c2c2c2"/>
+<text x="647.0699729928799" y="258" text-anchor="middle" fill="#666666" font-size="12">3.5 s</text>
+<rect x="124.8" y="211.0" width="41.3" height="14" rx="3" fill="#257de0"/>
+<rect x="120.8" y="131.0" width="46.6" height="14" rx="3" fill="#257de0"/>
+<rect x="120.8" y="91.0" width="46.7" height="14" rx="3" fill="#257de0"/>
+<rect x="107.1" y="171.0" width="60.4" height="14" rx="3" fill="#257de0"/>
+<rect x="246.3" y="211.0" width="36.9" height="14" rx="3" fill="#257de0"/>
+<rect x="234.2" y="91.0" width="50.3" height="14" rx="3" fill="#257de0"/>
+<rect x="251.0" y="131.0" width="33.5" height="14" rx="3" fill="#257de0"/>
+<rect x="235.2" y="171.0" width="51.3" height="14" rx="3" fill="#257de0"/>
+<rect x="342.4" y="211.0" width="59.2" height="14" rx="3" fill="#257de0"/>
+<rect x="343.2" y="131.0" width="58.6" height="14" rx="3" fill="#257de0"/>
+<rect x="357.8" y="171.0" width="45.6" height="14" rx="3" fill="#257de0"/>
+<rect x="347.0" y="91.0" width="56.6" height="14" rx="3" fill="#257de0"/>
+<rect x="448.6" y="91.0" width="50.0" height="14" rx="3" fill="#257de0"/>
+<rect x="462.2" y="171.0" width="36.7" height="14" rx="3" fill="#257de0"/>
+<rect x="470.2" y="131.0" width="28.7" height="14" rx="3" fill="#257de0"/>
+<rect x="456.0" y="211.0" width="43.9" height="14" rx="3" fill="#257de0"/>
+<rect x="556.6" y="171.0" width="33.9" height="14" rx="3" fill="#257de0"/>
+<rect x="560.9" y="131.0" width="30.4" height="14" rx="3" fill="#257de0"/>
+<rect x="540.2" y="91.0" width="51.5" height="14" rx="3" fill="#257de0"/>
+<rect x="547.8" y="211.0" width="43.9" height="14" rx="3" fill="#257de0"/>
+<rect x="655.6" y="211.0" width="45.3" height="14" rx="3" fill="#257de0"/>
+<rect x="646.1" y="91.0" width="58.4" height="14" rx="3" fill="#257de0"/>
+<rect x="641.7" y="171.0" width="62.9" height="14" rx="3" fill="#257de0"/>
+<rect x="634.0" y="131.0" width="70.6" height="14" rx="3" fill="#257de0"/>
+<path d="M107.4 164 v28" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M107.4 164 v28" stroke="#f47230" stroke-width="3" stroke-linecap="round"/>
+<circle cx="107.4" cy="164" r="4" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<path d="M234.0 84 v28" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M234.0 84 v28" stroke="#f47230" stroke-width="3" stroke-linecap="round"/>
+<circle cx="234.0" cy="84" r="4" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<path d="M342.4 204 v28" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M342.4 204 v28" stroke="#f47230" stroke-width="3" stroke-linecap="round"/>
+<circle cx="342.4" cy="204" r="4" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<path d="M448.6 84 v28" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M448.6 84 v28" stroke="#f47230" stroke-width="3" stroke-linecap="round"/>
+<circle cx="448.6" cy="84" r="4" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<path d="M540.1 84 v28" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M540.1 84 v28" stroke="#f47230" stroke-width="3" stroke-linecap="round"/>
+<circle cx="540.1" cy="84" r="4" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<path d="M634.0 124 v28" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M634.0 124 v28" stroke="#f47230" stroke-width="3" stroke-linecap="round"/>
+<circle cx="634.0" cy="124" r="4" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+</svg>

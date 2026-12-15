@@ -1,0 +1,20 @@
+# Post series. A post joins one with `series: <key>` in its front matter; the list is rendered
+# by _includes/series.html. A part is linked only once a post with that URL exists, so parts can
+# be published one at a time.
+btrace-3:
+  title: "The BTrace 3.0 series"
+  parts:
+    - url: /posts/btrace-3-0-0-released
+      title: "BTrace 3.0.0 is out"
+    - url: /posts/btrace-3-0-0
+      title: "BTrace 3.0: trace a running JVM in one line"
+    - url: /posts/btrace-3-production-attach
+      title: "Attaching to a production JVM without sweating"
+    - url: /posts/btrace-3-agentic-investigation
+      title: "Let the AI probe it: debugging a vendor SDK live"
+    - url: /posts/btrace-3-extensions
+      title: "Extensions: isolation, permissions, and an OTel exporter"
+    - url: /posts/btrace-3-under-the-hood
+      title: "Inside: one masked jar, a fat agent, two bytecode backends"
+    - url: /posts/btrace-3-for-2x-users
+      title: "For 2.x users: what changed and what breaks"

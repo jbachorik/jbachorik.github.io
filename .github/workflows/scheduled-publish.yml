@@ -1,0 +1,21 @@
+# GitHub Pages (classic "deploy from a branch") rebuilds only on a push, and skips posts dated in
+# the future. This asks for a rebuild every weekday morning, so a post committed ahead of time with
+# a future date goes live on that date without another push.
+name: Publish scheduled posts
+
+on:
+  schedule:
+    - cron: "0 7 * * 1-5"   # 07:00 UTC, Monday to Friday
+  workflow_dispatch:
+
+permissions:
+  pages: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request a GitHub Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"

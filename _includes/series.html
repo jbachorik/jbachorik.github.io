@@ -1,0 +1,20 @@
+{%- assign series = site.data.series[page.series] -%}
+{%- if series -%}
+<aside class="series-nav" style="margin: 2em 0; padding: 1em 1.25em; border: 1px solid #e8e8e8; border-radius: 6px; background: #fafafa;">
+  <p style="margin: 0 0 0.5em;"><strong>{{ series.title }}</strong></p>
+  <ol style="margin-bottom: 0;">
+    {%- for part in series.parts -%}
+    {%- assign published = site.posts | where: "url", part.url | first -%}
+    <li>
+      {%- if part.url == page.url -%}
+      <strong>{{ part.title }}</strong> (this post)
+      {%- elsif published -%}
+      <a href="{{ part.url | relative_url }}">{{ part.title }}</a>
+      {%- else -%}
+      {{ part.title }} <em>(coming up)</em>
+      {%- endif -%}
+    </li>
+    {%- endfor -%}
+  </ol>
+</aside>
+{%- endif -%}

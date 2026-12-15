@@ -27,6 +27,14 @@ url: "https://jbachorik.github.io" # the base hostname & protocol for your site
 twitter_username: BachorikJ
 github_username:  jbachorik
 
+# BTrace release the 3.0 series posts are written against: {{ site.btrace_version }} in
+# commands and links. Changing it needs a server restart, like the rest of this file.
+btrace_version: "3.0.0"
+
+# Posts dated in the future stay unpublished until a build runs on or after their date.
+# .github/workflows/scheduled-publish.yml rebuilds the site every weekday morning for that.
+future: false
+
 markdown: kramdown
 
 # Build settings
