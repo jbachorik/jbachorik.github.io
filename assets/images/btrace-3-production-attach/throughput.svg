@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 360" width="740" height="360" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#191919">
+<title id="t">Hot loop throughput before, during and after a BTrace probe</title>
+<desc id="d">Line chart. About 529 million calls per second before the probe, about 201 million while an empty probe handler is attached to the hot method, and about 531 million again within four seconds of the client exiting.</desc>
+<rect width="740" height="360" fill="#ffffff"/>
+<text x="56" y="22" fill="#191919" font-size="15" font-weight="600">Throughput of the hot loop, as printed by the application</text>
+<text x="56" y="40" fill="#666666" font-size="13">Million calls per second, one sample every 2 s</text>
+<rect x="247.6" y="56" width="234.2" height="260" fill="#f3f3f3"/>
+<text x="364.7096774193549" y="74" text-anchor="middle" fill="#666666" font-size="13">probe attached</text>
+<line x1="56" x2="716" y1="316.0" y2="316.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="48" y="320.0" text-anchor="end" fill="#666666" font-size="12">0</text>
+<line x1="56" x2="716" y1="229.3" y2="229.3" stroke="#e7e7e7" stroke-width="1"/>
+<text x="48" y="233.33333333333334" text-anchor="end" fill="#666666" font-size="12">200</text>
+<line x1="56" x2="716" y1="142.7" y2="142.7" stroke="#e7e7e7" stroke-width="1"/>
+<text x="48" y="146.66666666666669" text-anchor="end" fill="#666666" font-size="12">400</text>
+<line x1="56" x2="716" y1="56.0" y2="56.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="48" y="60.0" text-anchor="end" fill="#666666" font-size="12">600</text>
+<text x="56.0" y="334" text-anchor="middle" fill="#666666" font-size="12">0 s</text>
+<text x="162.4516129032258" y="334" text-anchor="middle" fill="#666666" font-size="12">10 s</text>
+<text x="268.9032258064516" y="334" text-anchor="middle" fill="#666666" font-size="12">20 s</text>
+<text x="375.35483870967744" y="334" text-anchor="middle" fill="#666666" font-size="12">30 s</text>
+<text x="481.80645161290323" y="334" text-anchor="middle" fill="#666666" font-size="12">40 s</text>
+<text x="588.258064516129" y="334" text-anchor="middle" fill="#666666" font-size="12">50 s</text>
+<text x="694.7096774193549" y="334" text-anchor="middle" fill="#666666" font-size="12">60 s</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="77.3,88.8 98.6,84.7 119.9,88.7 141.2,86.6 162.5,82.7 183.7,84.3 205.0,87.6 226.3,89.2 247.6,86.7 268.9,129.1 290.2,228.0 311.5,228.5 332.8,229.2 354.1,229.4 375.4,228.1 396.6,228.2 417.9,228.2 439.2,228.5 460.5,230.0 481.8,231.4 503.1,147.1 524.4,85.5 545.7,84.7 567.0,89.0 588.3,87.2 609.5,81.1 630.8,83.2 652.1,87.2 673.4,87.8 694.7,88.8 716.0,86.2"/>
+<circle cx="77.3" cy="88.8" r="4" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="375.4" cy="228.1" r="4" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="716.0" cy="86.2" r="4" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="81.29032258064515" y="76.75999999999999" fill="#191919" font-size="13" font-weight="600">529 M/s before</text>
+<text x="375.35483870967744" y="252.07666666666665" text-anchor="middle" fill="#191919" font-size="13" font-weight="600">201 M/s with an empty handler</text>
+<text x="716.0" y="74.20333333333335" text-anchor="end" fill="#191919" font-size="13" font-weight="600">531 M/s after</text>
+<text x="545.6774193548388" y="173.0" fill="#666666" font-size="13">client exits,</text>
+<text x="545.6774193548388" y="189.0" fill="#666666" font-size="13">bytecode restored</text>
+</svg>

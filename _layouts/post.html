@@ -24,6 +24,10 @@ layout: default
         {{ content }}
     </div>
 
+    {%- if page.series -%}
+    {%- include series.html -%}
+    {%- endif -%}
+
     <script src="https://utteranc.es/client.js"
             repo="jbachorik/jbachorik.github.io"
             issue-term="pathname"

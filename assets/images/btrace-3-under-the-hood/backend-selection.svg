@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 266" width="740" height="266" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#191919">
+<title id="t">Instrumentation backend by class file version</title>
+<desc id="d">A number line of class file major versions from 52 (Java 8) upward. Versions up to 71 (Java 27) are handled by the ASM backend; version 72 (Java 28 early access) and anything newer goes to the ClassFile API backend.</desc>
+<rect width="740" height="266" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
+<text x="16" y="22" fill="#191919" font-size="15" font-weight="600">Which backend instruments a class</text>
+<text x="16" y="40" fill="#666666" font-size="13">Decided per class, by its class file major version</text>
+<rect x="20" y="96" width="578" height="24" rx="4" fill="#257de0"/>
+<path d="M600 96 h92.80000000000001 l12 12 l-12 12 h-92.80000000000001 z" fill="#f47230"/>
+<text x="30" y="112" fill="#ffffff" font-size="13" font-weight="600">ASM backend (the default)</text>
+<text x="608" y="112" fill="#ffffff" font-size="13" font-weight="600">ClassFile API</text>
+<line x1="599" x2="599" y1="74" y2="120" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="591" y="84" text-anchor="end" fill="#666666" font-size="13">validated ceiling: 71</text>
+<line x1="34.5" x2="34.5" y1="122" y2="128" stroke="#c2c2c2"/>
+<text x="34.5" y="142" text-anchor="middle" fill="#191919" font-size="12" font-weight="600">52</text>
+<text x="34.5" y="158" text-anchor="middle" fill="#666666" font-size="12">Java 8</text>
+<line x1="121.5" x2="121.5" y1="122" y2="128" stroke="#c2c2c2"/>
+<text x="121.5" y="142" text-anchor="middle" fill="#191919" font-size="12" font-weight="600">55</text>
+<text x="121.5" y="158" text-anchor="middle" fill="#666666" font-size="12">11</text>
+<line x1="295.5" x2="295.5" y1="122" y2="128" stroke="#c2c2c2"/>
+<text x="295.5" y="142" text-anchor="middle" fill="#191919" font-size="12" font-weight="600">61</text>
+<text x="295.5" y="158" text-anchor="middle" fill="#666666" font-size="12">17</text>
+<line x1="411.5" x2="411.5" y1="122" y2="128" stroke="#c2c2c2"/>
+<text x="411.5" y="142" text-anchor="middle" fill="#191919" font-size="12" font-weight="600">65</text>
+<text x="411.5" y="158" text-anchor="middle" fill="#666666" font-size="12">21</text>
+<line x1="498.5" x2="498.5" y1="122" y2="128" stroke="#c2c2c2"/>
+<text x="498.5" y="142" text-anchor="middle" fill="#191919" font-size="12" font-weight="600">68</text>
+<text x="498.5" y="158" text-anchor="middle" fill="#666666" font-size="12">24</text>
+<line x1="585.5" x2="585.5" y1="122" y2="128" stroke="#c2c2c2"/>
+<text x="585.5" y="142" text-anchor="middle" fill="#191919" font-size="12" font-weight="600">71</text>
+<text x="585.5" y="158" text-anchor="middle" fill="#666666" font-size="12">27</text>
+<line x1="614.5" x2="614.5" y1="122" y2="128" stroke="#c2c2c2"/>
+<text x="614.5" y="142" text-anchor="middle" fill="#191919" font-size="12" font-weight="600">72</text>
+<text x="614.5" y="158" text-anchor="middle" fill="#666666" font-size="12">28 EA</text>
+<text x="16" y="186" fill="#191919" font-size="13" font-weight="600">Class file version 71 or below</text>
+<text x="16" y="204" fill="#666666" font-size="13">Parsed and rewritten by ASM. The ceiling is raised by hand,</text>
+<text x="16" y="221" fill="#666666" font-size="13">after the output has been checked on a new class file version.</text>
+<text x="410" y="186" fill="#191919" font-size="13" font-weight="600">Anything newer</text>
+<text x="410" y="204" fill="#666666" font-size="13">Routed to the JDK&#8217;s own java.lang.classfile, loaded</text>
+<text x="410" y="221" fill="#666666" font-size="13">lazily when the first such class arrives. If that load fails,</text>
+<text x="410" y="238" fill="#666666" font-size="13">the class stays uninstrumented and the client is told why.</text>
+</svg>

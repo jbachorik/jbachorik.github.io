@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 232" width="740" height="232" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#191919">
+<title id="t">Size of the change between BTrace 2.2.6 and 3.0.0</title>
+<desc id="d">588 commits touching 1,899 files, 202,485 lines added and 30,660 removed. Of the files, 649 are under src/main, 797 under src/test, 241 are documentation and demos, and 212 are everything else.</desc>
+<rect width="740" height="232" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
+<text x="16" y="22" fill="#191919" font-size="15" font-weight="600">How much changed between 2.2.6 and 3.0.0</text>
+<text x="16" y="40" fill="#666666" font-size="13">git log and git diff from the v2.2.6 tag to the v3.0.0 tag</text>
+<text x="16" y="92" fill="#191919" font-size="30" font-weight="600">588</text>
+<text x="16" y="112" fill="#666666" font-size="13">commits</text>
+<text x="196" y="92" fill="#191919" font-size="30" font-weight="600">1,899</text>
+<text x="196" y="112" fill="#666666" font-size="13">files touched</text>
+<text x="376" y="92" fill="#191919" font-size="30" font-weight="600">+202K</text>
+<text x="376" y="112" fill="#666666" font-size="13">lines added</text>
+<text x="556" y="92" fill="#191919" font-size="30" font-weight="600">&#8722;31K</text>
+<text x="556" y="112" fill="#666666" font-size="13">lines removed</text>
+<text x="16" y="146" fill="#666666" font-size="13">Files touched, by kind</text>
+<rect x="16.0" y="156" width="239.9" height="28" rx="4" fill="#257de0"/>
+<text x="24" y="175" fill="#ffffff" font-size="13" font-weight="600">649</text>
+<rect x="16" y="200" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="32" y="210" fill="#666666" font-size="13">Main source</text>
+<rect x="257.9" y="156" width="294.6" height="28" rx="4" fill="#f47230"/>
+<text x="265.914691943128" y="175" fill="#ffffff" font-size="13" font-weight="600">797</text>
+<rect x="166" y="200" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="182" y="210" fill="#666666" font-size="13">Tests</text>
+<rect x="554.5" y="156" width="89.1" height="28" rx="4" fill="#00b894"/>
+<text x="562.5402843601896" y="175" fill="#ffffff" font-size="13" font-weight="600">241</text>
+<rect x="316" y="200" width="10" height="10" rx="2" fill="#00b894"/>
+<text x="332" y="210" fill="#666666" font-size="13">Docs and demos</text>
+<rect x="645.6" y="156" width="78.4" height="28" rx="4" fill="#c2c2c2"/>
+<text x="653.6303317535545" y="175" fill="#0b0b0b" font-size="13" font-weight="600">212</text>
+<rect x="466" y="200" width="10" height="10" rx="2" fill="#c2c2c2"/>
+<text x="482" y="210" fill="#666666" font-size="13">Everything else</text>
+</svg>
